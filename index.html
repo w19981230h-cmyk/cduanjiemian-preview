@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>健康档案</title>
+    <link rel="stylesheet" href="./preview.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="home-screen active" data-screen="home">
+        <div class="home-status">
+          <strong>9:41</strong>
+          <div class="home-system-icons"><span></span><span></span><span></span></div>
+        </div>
+        <header class="follow-top">
+          <div class="hospital">
+            <span>✚</span>
+            <b>行稳测试第一人民医院</b>
+          </div>
+          <div class="wechat-pill">
+            <b>•••</b>
+            <i></i>
+            <span>◎</span>
+          </div>
+        </header>
+
+        <div class="follow-assistant">
+          <img class="follow-robot" src="./assets/follow-robot.png" alt="健康小助手" />
+          <div class="assistant-bubble">
+            <h1>Hi~ 我是你的健康小助手</h1>
+            <div class="search-box">
+              <span>感冒发烧用药指南</span>
+              <button>➤</button>
+            </div>
+            <p>◆ 内容由AI辅助生成，请注意辨别 ◆</p>
+          </div>
+        </div>
+
+        <section class="follow-schedule">
+          <div class="follow-section-title">
+            <b>健康日程</b>
+            <button>全部 (12) 〉</button>
+          </div>
+          <button class="schedule-item">
+            <b>完善健康信息</b>
+            <span><i>本人</i> 张患者 ｜ 截至11-12</span>
+            <em>›</em>
+          </button>
+          <button class="schedule-item">
+            <b>预约就诊：妇科-张医生</b>
+            <span><i>本人</i> 张患者 ｜ 03-11 12:30</span>
+            <em>›</em>
+          </button>
+          <button class="schedule-item">
+            <b>妇科健康宣教文章</b>
+            <span><i>本人</i> 张患者 ｜ 截至11-12</span>
+            <em>›</em>
+          </button>
+        </section>
+
+        <section class="quick-entry card">
+          <button data-action="open-archive"><span>档案</span><b>健康档案</b></button>
+          <button><span>W</span><b>体检预约</b></button>
+          <button><span>✎</span><b>随访计划</b></button>
+          <button><span>礼</span><b>随访计划</b></button>
+          <button><span>礼</span><b>随访计划</b></button>
+        </section>
+
+        <section class="family-section">
+          <div class="follow-section-title">
+            <b>家庭档案</b>
+          </div>
+          <button class="family-patient-card card" data-action="open-archive">
+            <div class="family-patient-head">
+              <img src="./assets/follow-avatar.png" alt="张患者" />
+              <div>
+                <b>张患者</b>
+                <span>更新于2小时前</span>
+              </div>
+              <em>›</em>
+            </div>
+            <p>✦ 妇科资料待完善，建议补充经期与就医资料，便于持续管理。</p>
+            <div class="family-stats">
+              <span><b>正常</b><em>健康评级</em></span>
+              <span><b class="orange">115/95<small> mmHg</small></b><em>健康指标</em></span>
+              <span><b>1 份<i></i></b><em>就医资料</em></span>
+            </div>
+          </button>
+          <button class="family-patient-card card" data-action="open-archive">
+            <div class="family-patient-head">
+              <img src="./assets/follow-avatar.png" alt="张患者" />
+              <div>
+                <b>张患者</b>
+                <span>更新于2小时前</span>
+              </div>
+              <em>›</em>
+            </div>
+            <p>✦ 近期报告已有更新，建议关注检查结果并按时复查。</p>
+            <div class="family-stats">
+              <span><b>正常</b><em>健康评级</em></span>
+              <span><b class="orange">7.2<small> mmol/L</small></b><em>健康指标</em></span>
+              <span><b>1 份<i></i></b><em>就医资料</em></span>
+            </div>
+          </button>
+          <button class="add-member">♙ 添加成员</button>
+        </section>
+
+        <nav class="home-tabbar">
+          <button class="active">健康管理</button>
+          <button>随访计划</button>
+          <button>个人中心</button>
+        </nav>
+      </section>
+
+      <section class="archive-screen" data-screen="archive">
+        <div class="archive-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-home">‹</button>
+            <h1>健康档案</h1>
+            <div class="capsule">
+              <span>•••</span>
+              <i></i>
+              <span>◎</span>
+            </div>
+          </header>
+
+          <section class="patient-row">
+            <div class="patient-main">
+              <img src="./assets/archive-avatar.png" alt="张患者" />
+              <div>
+                <b>张患者</b>
+                <span>编辑资料 〉</span>
+              </div>
+            </div>
+            <img class="patient-small" src="./assets/archive-avatar.png" alt="张患者" />
+            <button class="patient-add">＋</button>
+          </section>
+
+          <section class="hero-area">
+            <div class="rating-card">
+              <div class="gauge-card">
+                <div class="gauge-ring">
+                  <span class="rating-good">良好</span>
+                  <span class="rating-empty">--</span>
+                </div>
+                <p class="rating-label">健康评级</p>
+                <p class="rating-rank">超过了 <b>62%</b> 的同龄人</p>
+                <p class="rating-tip"><i></i>完善资料评估更准确</p>
+              </div>
+              <button class="complete-row" data-action="feedback">
+                <span>档案完整度</span>
+                <b>15%</b>
+                <em>〉</em>
+              </button>
+              <div class="progress"><span></span></div>
+            </div>
+
+            <img class="person person-good" src="./assets/archive-person-good.png" alt="人物形象" />
+            <img class="person person-empty" src="./assets/archive-person.png" alt="人物形象" />
+          </section>
+
+          <div class="nurse-card" data-action="quick-period">
+            <img src="./assets/archive-robot.png" alt="医护助理" />
+            <div>
+              <b>医护助理</b>
+              <p data-assistant-text>月经来了吗？可以快捷记录月经</p>
+            </div>
+            <button class="nurse-arrow" data-action="quick-period">›</button>
+          </div>
+        </div>
+
+        <section class="content-panel">
+          <nav class="archive-tabbar">
+            <button class="tab-btn" data-archive-tab="medical">
+              <i>▣</i>
+              <span>就医治疗</span>
+            </button>
+            <button class="tab-btn" data-archive-tab="metrics">
+              <i>▥</i>
+              <span>健康指标</span>
+            </button>
+            <button class="tab-btn active" data-archive-tab="history">
+              <i>▤</i>
+              <span>健康史</span>
+            </button>
+            <button class="tab-btn only-display" data-action="feedback">
+              <i>▣</i>
+              <span>健康自测</span>
+            </button>
+            <button class="tab-btn" data-archive-tab="female">
+              <i>○</i>
+              <span>女性健康</span>
+            </button>
+          </nav>
+
+          <div class="tab-content active" data-content="history">
+            <section class="info-section">
+              <div class="section-head">
+                <h2>既往史</h2>
+                <button data-action="feedback">编辑 〉</button>
+              </div>
+              <div class="field-card">
+                <p><span>既往疾病</span><b>待补充</b></p>
+                <p><span>手术情况</span><b>待补充</b></p>
+                <p><span>过敏史</span><b>待补充</b></p>
+              </div>
+            </section>
+
+            <section class="info-section">
+              <div class="section-head">
+                <h2>个人史</h2>
+                <button data-action="feedback">编辑 〉</button>
+              </div>
+              <div class="field-card">
+                <p><span>月经情况</span><b>待补充</b></p>
+                <p><span>孕产情况</span><b>待补充</b></p>
+                <p><span>吸烟情况</span><b>待补充</b></p>
+                <p><span>饮酒情况</span><b>待补充</b></p>
+              </div>
+            </section>
+
+            <section class="info-section">
+              <div class="section-head">
+                <h2>家族史</h2>
+                <button data-action="feedback">编辑 〉</button>
+              </div>
+              <div class="field-card">
+                <p><span>家族疾病</span><b>待补充</b></p>
+              </div>
+            </section>
+          </div>
+
+          <div class="tab-content" data-content="metrics">
+            <section class="info-section">
+              <div class="section-head">
+                <h2>健康指标</h2>
+                <button data-action="feedback">▣ 我的设备 〉</button>
+              </div>
+              <div class="metric-grid">
+                <article class="metric-card">
+                  <div class="metric-title">
+                    <h3>♧ 血压</h3>
+                    <span>偏低</span>
+                  </div>
+                  <div class="metric-value">120/80 <small>mmHg</small></div>
+                  <div class="bar-chart">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                  <p>◷ 2025/10/20 15:02</p>
+                </article>
+
+                <article class="metric-card">
+                  <div class="metric-title">
+                    <h3>♧ 血糖</h3>
+                  </div>
+                  <div class="metric-value">7.24 <small>mol/L</small></div>
+                  <div class="line-chart">
+                    <svg viewBox="0 0 130 48" preserveAspectRatio="none">
+                      <path d="M2 31 C18 25,22 23,34 26 S51 26,58 17 S74 49,86 27 S101 25,111 15 S123 22,128 21" />
+                      <path class="area" d="M2 31 C18 25,22 23,34 26 S51 26,58 17 S74 49,86 27 S101 25,111 15 S123 22,128 21 L128 48 L2 48 Z" />
+                    </svg>
+                  </div>
+                  <p>◷ 2025/10/20 15:02</p>
+                </article>
+              </div>
+            </section>
+          </div>
+
+          <div class="tab-content" data-content="medical">
+            <section class="info-section medical-section">
+              <div class="medical-action-row">
+                <button class="medical-upload-btn" data-action="open-upload-sheet">+ 上传报告</button>
+                <button class="report-processing-entry" data-action="open-report-processing">
+                  <b data-parse-entry-title>暂无任务</b>
+                  <span data-parse-entry-desc>解析任务</span>
+                </button>
+              </div>
+
+              <nav class="record-type-tabs">
+                <button class="active" data-record-tab="all">全部</button>
+                <button data-record-tab="outpatient">门诊病历</button>
+                <button data-record-tab="check">检查报告</button>
+                <button data-record-tab="lab">检验报告</button>
+                <button data-record-tab="discharge">出院记录</button>
+                <button data-record-tab="exam">体检报告</button>
+                <button data-record-tab="other">其他</button>
+              </nav>
+
+              <div class="upload-progress" hidden>
+                <div class="upload-progress-head">
+                  <span>⇧</span>
+                  <b data-upload-text>上传中 0/3</b>
+                </div>
+                <div class="upload-progress-bar"><i data-upload-bar></i></div>
+                <p>上传中可退出操作其他档案信息</p>
+              </div>
+
+              <div class="record-list-panel active" data-record-content="all">
+                <div class="month-title"><i></i><span>2026年05月</span></div>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="门(急)诊病历">
+                  <div class="report-card-top">
+                    <b>报告单 <em class="tag tag-new">新增</em></b>
+                    <span>检查时间：2026.05.21</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>门(急)诊病历</h3>
+                      <p>来源：手动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="腹部超声检查报告单">
+                  <div class="report-card-top">
+                    <b>报告单</b>
+                    <span>检查时间：2026.05.18</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>腹部超声检查报告单</h3>
+                      <p>来源：自动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="record-list-panel" data-record-content="outpatient">
+                <div class="month-title"><i></i><span>2026年05月</span></div>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="门(急)诊病历">
+                  <div class="report-card-top">
+                    <b>报告单 <em class="tag tag-new">新增</em></b>
+                    <span>检查时间：2026.05.21</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>门(急)诊病历</h3>
+                      <p>来源：手动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="record-list-panel" data-record-content="check">
+                <div class="month-title"><i></i><span>2026年05月</span></div>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="腹部超声检查报告单">
+                  <div class="report-card-top">
+                    <b>报告单</b>
+                    <span>检查时间：2026.05.18</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>腹部超声检查报告单</h3>
+                      <p>来源：自动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="record-list-panel" data-record-content="lab">
+                <div class="month-title"><i></i><span>2026年05月</span></div>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="血常规检验报告单">
+                  <div class="report-card-top">
+                    <b>报告单</b>
+                    <span>检查时间：2026.05.20</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>血常规检验报告单</h3>
+                      <p>来源：自动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="record-list-panel" data-record-content="discharge">
+                <div class="record-empty">暂无数据</div>
+              </div>
+
+              <div class="record-list-panel" data-record-content="exam">
+                <div class="month-title"><i></i><span>2026年04月</span></div>
+                <article class="report-card" data-action="open-report-detail" data-ai-status="parsed" data-report-name="年度体检报告">
+                  <div class="report-card-top">
+                    <b>报告单</b>
+                    <span>检查时间：2026.04.12</span>
+                  </div>
+                  <div class="report-card-main">
+                    <div>
+                      <h3>年度体检报告</h3>
+                      <p>来源：手动上传</p>
+                    </div>
+                    <div class="report-thumb"></div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="record-list-panel" data-record-content="other">
+                <div class="record-empty">暂无数据</div>
+              </div>
+
+              <button class="missing-info-toast" data-action="open-missing-sheet" hidden>
+                <i>✓</i>
+                <span>有 <b data-missing-count>1</b> 份资料信息不完整，请补充完善</span>
+                <em>›</em>
+              </button>
+            </section>
+          </div>
+
+          <div class="tab-content" data-content="female">
+            <section class="info-section female-section">
+              <div class="female-card">
+                <div class="female-head">
+                  <div>
+                    <h2>女性健康</h2>
+                    <p>记录经期后，可预测下一次经期时间</p>
+                    <button class="cycle-setting-row" data-action="open-cycle-settings">
+                      <span data-cycle-summary>周期 28 天 · 经期 5 天</span>
+                      <em>修改 〉</em>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="female-state female-empty">
+                  <div class="cycle-visual empty-visual">
+                    <span>○</span>
+                  </div>
+                  <div>
+                    <b>暂无经期记录</b>
+                    <p>记录经期后，可为你预测下一次经期时间</p>
+                  </div>
+                </div>
+
+                <button class="female-state female-luteal" data-action="open-female-detail">
+                  <div class="cycle-visual luteal-visual">
+                    <span>黄</span>
+                  </div>
+                  <div>
+                    <b>当前阶段（黄体期）</b>
+                    <p>预计 8 天后经期开始</p>
+                    <p>预测经期开始日：6月9日</p>
+                  </div>
+                </button>
+
+                <button class="female-state female-follicular" data-action="open-female-detail">
+                  <div class="cycle-visual follicular-visual">
+                    <span>卵</span>
+                  </div>
+                  <div>
+                    <b>当前阶段（黄体期）</b>
+                    <p>预计 8 天后经期开始</p>
+                    <p>预测经期开始日：6月9日</p>
+                  </div>
+                </button>
+
+                <button class="female-state female-active" data-action="open-female-detail">
+                  <div class="cycle-visual period-visual">
+                    <span>经</span>
+                  </div>
+                  <div>
+                    <b>经期第 1 天</b>
+                    <p data-period-end>预计结束：2026-06-04</p>
+                    <p data-period-start>开始日期：2026-05-31</p>
+                    <p data-next-period>预计下次经期：2026-06-28</p>
+                  </div>
+                </button>
+
+                <div class="phase-grid">
+                  <div class="phase-item phase-menstrual" data-phase="menstrual">
+                    <i></i>
+                    <b>经期</b>
+                    <span>第1-5天</span>
+                  </div>
+                  <div class="phase-item phase-follicular" data-phase="follicular">
+                    <i></i>
+                    <b>卵泡期</b>
+                    <span>恢复调整</span>
+                  </div>
+                  <div class="phase-item phase-ovulation" data-phase="ovulation">
+                    <i></i>
+                    <b>排卵期</b>
+                    <span>易感窗口</span>
+                  </div>
+                  <div class="phase-item phase-luteal" data-phase="luteal">
+                    <i></i>
+                    <b>黄体期</b>
+                    <span>经前阶段</span>
+                  </div>
+                </div>
+
+                <button class="period-main-btn" data-action="open-period-picker">经期来了</button>
+
+                <div class="cycle-guide">
+                  <p>填写你的周期天数和经期时长，下次预测会更准哦～</p>
+                  <div>
+                    <button data-action="open-cycle-form">去填写</button>
+                    <button data-action="dismiss-guide">暂不需要</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </section>
+
+      <section class="period-record-screen" data-screen="female-detail">
+        <div class="record-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-medical">‹</button>
+            <h1>女性健康</h1>
+            <div></div>
+          </header>
+        </div>
+
+        <section class="record-content female-detail-content" data-detail-phase="active">
+          <button class="detail-status-card" data-action="feedback">
+            <div class="cycle-visual period-visual">
+              <span>经</span>
+            </div>
+            <div>
+              <b>经期第 1 天</b>
+              <p>预计 5 天后结束</p>
+              <p>本次开始日：6月1日</p>
+            </div>
+          </button>
+
+          <div class="record-summary-card">
+            <span><b>28 天</b><em>平均周期</em></span>
+            <span><b>5 天</b><em>平均经期</em></span>
+          </div>
+
+          <div class="record-list">
+            <article>
+              <div>
+                <p>6月1日 - 6月5日</p>
+                <em>本次周期：28 天</em>
+                <em>经期时长：5 天</em>
+              </div>
+              <div class="swipe-actions">
+                <button data-action="open-period-edit-sheet">编辑</button>
+                <button data-action="delete-record">删除</button>
+              </div>
+            </article>
+            <article>
+              <div>
+                <p>5月1日 - 5月5日</p>
+                <em>本次周期：28 天</em>
+                <em>经期时长：5 天</em>
+              </div>
+              <div class="swipe-actions">
+                <button data-action="open-period-edit-sheet">编辑</button>
+                <button data-action="delete-record">删除</button>
+              </div>
+            </article>
+            <article>
+              <div>
+                <p>4月3日 - 4月8日</p>
+                <em>本次周期：30 天</em>
+                <em>经期时长：6 天</em>
+              </div>
+              <div class="swipe-actions">
+                <button data-action="open-period-edit-sheet">编辑</button>
+                <button data-action="delete-record">删除</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <button class="supplement-btn" data-action="open-period-end-picker">经期结束</button>
+      </section>
+
+      <section class="period-record-screen" data-screen="cycle-settings">
+        <div class="record-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-medical">‹</button>
+            <h1>经期设置</h1>
+            <div></div>
+          </header>
+        </div>
+        <section class="settings-content">
+          <div class="setting-card">
+            <label>平均周期天数</label>
+            <input type="number" value="28" />
+          </div>
+          <div class="setting-card">
+            <label>平均经期天数</label>
+            <input type="number" value="5" />
+          </div>
+          <div class="setting-card switch-row">
+            <span>是否开启预测提醒</span>
+            <button class="switch-on">开启</button>
+          </div>
+          <div class="setting-card">
+            <label>提醒时间</label>
+            <input type="time" value="09:00" />
+          </div>
+        </section>
+        <button class="supplement-btn" data-action="save-settings">保存</button>
+      </section>
+
+      <section class="report-loading-screen" data-screen="report-loading">
+        <div class="assistant-loading-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons"><span></span><span></span><span></span></div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-medical">‹</button>
+            <h1>健康解析助手</h1>
+            <div class="capsule">
+              <span>•••</span>
+              <i></i>
+              <span>⊙</span>
+            </div>
+          </header>
+          <section class="scan-hero">
+            <div class="scan-tag tag-file">✦ 文件识别</div>
+            <div class="scan-tag tag-privacy">✦ 信息脱敏</div>
+            <div class="scan-tag tag-ai-read">✦ 智能解析</div>
+            <div class="scan-frame">
+              <div class="scan-report">
+                <b>健康体检报告</b>
+                <small>Medical Examination Report</small>
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+              <span></span>
+            </div>
+          </section>
+        </div>
+        <section class="assistant-progress" data-recognize-state="loading">
+          <div class="loading-state">
+            <div class="assistant-row">
+              <div class="ai-orb"></div>
+              <h2>智能解析报告</h2>
+            </div>
+            <div class="recognize-progress"><i></i></div>
+            <p>智能内容识别中...</p>
+          </div>
+          <div class="fail-state">
+            <div class="fail-icon">×</div>
+            <h2>智能解析失败</h2>
+            <p>请上传清晰的病历或报告照片</p>
+            <button data-action="retry-upload">重新上传</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="report-detail-screen" data-screen="report-detail">
+        <div class="record-bg report-detail-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons"><span></span><span></span><span></span></div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-archive">‹</button>
+            <h1>报告单详情</h1>
+            <button class="delete-report-btn" data-action="delete-report" aria-label="删除"></button>
+          </header>
+        </div>
+        <section class="report-detail-content">
+          <article class="report-info-card">
+            <button class="report-preview" data-action="preview-report-image">
+              <span>图片预览</span>
+            </button>
+            <div class="report-info-fields">
+              <h2 data-detail-name>彩色超声检查报告单</h2>
+              <p><span>就诊医院</span><b>上海交通大学医学院附属第九人民医院浦分院</b></p>
+              <p><span>资料类型</span><b data-report-type>检查报告</b></p>
+              <p><span>报告时间</span><b data-report-time>2025.01.02</b></p>
+              <p><span>上传时间</span><b data-upload-time>2026.05.31</b></p>
+              <p><span>数据来源</span><b>上传保存</b></p>
+            </div>
+            <nav class="report-image-tabs" data-report-image-tabs hidden></nav>
+          </article>
+
+          <h2 class="ai-title">AI 解读</h2>
+          <article class="ai-empty-card">
+            <div class="empty-doctor"></div>
+            <h3>暂时没有解读内容</h3>
+            <p>点击下方 AI 解读按钮，查看详细解读和健康建议</p>
+          </article>
+          <article class="ai-card">
+            <h3>解读结果</h3>
+            <p class="ai-tip">AI 解读仅供参考，不能替代医生诊断。</p>
+            <section>
+              <h4>整体结论</h4>
+              <p>这份超声报告整体情况较平稳，未见明显器质性异常，主要需要关注子宫内膜厚度 5.8mm，需结合月经周期和症状判断意义。</p>
+            </section>
+            <section>
+              <h4>需要关注的指标</h4>
+              <table class="metric-table">
+                <thead><tr><th>项目</th><th>结果</th><th>参考 / 说明</th></tr></thead>
+                <tbody>
+                  <tr><td>子宫内膜厚度</td><td>5.8mm</td><td>需结合月经周期判断</td></tr>
+                  <tr><td>子宫大小</td><td>49×41×48mm</td><td>正常范围</td></tr>
+                  <tr><td>子宫肌层回声</td><td>欠均匀</td><td>轻度改变，可随访</td></tr>
+                  <tr><td>双侧卵巢</td><td>未见异常</td><td>正常</td></tr>
+                  <tr><td>盆腔积液</td><td>未见</td><td>正常</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section>
+              <h4>关于“子宫内膜 5.8mm”的解读</h4>
+              <ul>
+                <li>如果是月经刚结束，5.8mm 偏厚，建议进一步排查。</li>
+                <li>如果是排卵期或分泌期，这个厚度可以正常。</li>
+                <li>需要结合你的临床诊断、月经周期和症状综合判断。</li>
+              </ul>
+            </section>
+            <section>
+              <h4>建议下一步</h4>
+              <ol>
+                <li>确认检查时所处的月经周期阶段。</li>
+                <li>如伴随异常出血或腹痛，建议携报告就医复核。</li>
+                <li>建议保留后续检查报告，便于连续对比。</li>
+              </ol>
+            </section>
+          </article>
+        </section>
+        <div class="report-interpret-actions" aria-label="解读操作">
+          <button class="interpret-modify-btn" data-action="modify-report">修改</button>
+          <button class="interpret-cancel-btn" data-action="cancel-interpretation">取消解读</button>
+          <button class="interpret-redo-btn" data-action="reinterpret-current-report">重新解读</button>
+          <button class="interpret-confirm-btn" data-action="confirm-interpretation">确定</button>
+        </div>
+        <div class="unparsed-bottom-actions">
+          <div>
+            <button data-action="recognize-current-report">AI智能解读</button>
+          </div>
+        </div>
+        <button class="feedback-float">反馈与投诉</button>
+      </section>
+
+      <section class="report-edit-screen" data-screen="report-edit">
+        <div class="record-bg report-edit-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons"><span></span><span></span><span></span></div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-report-detail">‹</button>
+            <h1>报告单</h1>
+            <span></span>
+          </header>
+        </div>
+        <section class="report-edit-content">
+          <article class="report-edit-hero">
+            <button class="report-preview" data-action="preview-report-image">
+              <span>图片预览</span>
+            </button>
+            <div>
+              <h2>识别完成，请确认识别结果</h2>
+              <p><i></i>我们将严格保护您的隐私安全</p>
+            </div>
+          </article>
+
+          <article class="report-edit-card">
+            <h2>基础信息</h2>
+            <div class="report-edit-fields">
+              <p><span>资料名称 <em>*</em></span><input data-edit-report-name type="text" value="超声检查报告单" /></p>
+              <p><span>资料类型 <em>*</em></span><button class="report-edit-value" data-action="open-edit-report-type-picker"><b data-edit-report-type>检查报告</b><em>›</em></button></p>
+              <p><span>检测机构 <em>*</em></span><input data-edit-report-org type="text" value="杭州市富阳区妇幼保健院" /></p>
+              <p><span>报告日期 <em>*</em></span><button class="report-edit-value" data-action="open-edit-report-date-picker"><b data-edit-report-date>2026-05-31</b><em>›</em></button></p>
+            </div>
+          </article>
+        </section>
+        <div class="report-edit-actions">
+          <button data-action="save-report-edit">保存</button>
+        </div>
+      </section>
+
+      <section class="report-processing-screen" data-screen="report-processing">
+        <div class="record-bg">
+          <div class="status-bar">
+            <strong>9:41</strong>
+            <div class="status-icons"><span></span><span></span><span></span></div>
+          </div>
+          <header class="nav-bar">
+            <button class="back-btn" data-action="back-medical">‹</button>
+            <h1>报告解析</h1>
+            <span></span>
+          </header>
+        </div>
+        <section class="report-processing-content">
+          <div class="processing-report-list" data-processing-report-list></div>
+        </section>
+      </section>
+    </main>
+
+    <div class="confirm-mask" hidden>
+      <section class="confirm-dialog">
+        <h3>确认删除这条经期记录？</h3>
+        <p>删除后将影响后续经期预测，建议仅在记录错误时删除。</p>
+        <div>
+          <button data-action="cancel-delete">取消</button>
+          <button data-action="confirm-delete">确认删除</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="parse-dialog-mask" hidden>
+      <section class="ask-parse-dialog">
+        <div class="parse-icon">✓</div>
+        <h3>1份报告上传完成</h3>
+        <p>是否进行AI智能解析？</p>
+        <div>
+          <button data-action="close-parse-dialog">暂不解析</button>
+          <button data-action="start-ai-parse">AI智能解析</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="missing-sheet-mask" hidden>
+      <section class="missing-info-sheet">
+        <button class="sheet-close" data-action="close-missing-sheet">×</button>
+        <div class="missing-sheet-head">
+          <h3>就医资料上传</h3>
+          <p>有 <b data-missing-sheet-count>1</b> 份资料信息不完整，请补充完善</p>
+        </div>
+        <div class="missing-upload-list">
+          <button class="missing-upload-item missing-upload-item-incomplete" data-action="open-missing-date-picker">
+            <div>
+              <h4>超声检查报告单</h4>
+              <p data-missing-date-text>未识别到检测时间，去补充 ›</p>
+            </div>
+            <span class="missing-thumb"></span>
+          </button>
+        </div>
+        <div class="missing-form" hidden>
+          <article>
+            <div class="report-thumb"></div>
+            <div>
+              <label>资料类型</label>
+              <select>
+                <option>检查报告</option>
+                <option selected>检验报告</option>
+                <option>出院记录</option>
+                <option>体检报告</option>
+                <option>其他</option>
+              </select>
+              <label>检查时间</label>
+              <input type="date" value="2026-05-31" />
+              <label>就诊医院</label>
+              <input type="text" value="行稳测试第一人民医院" />
+            </div>
+          </article>
+          <button class="missing-save" data-action="save-missing-info">保存</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="upload-sheet-mask" hidden>
+      <section class="upload-sheet" data-upload-state="empty">
+        <header>
+          <div class="upload-title-icon">▣</div>
+          <h3>上传资料</h3>
+        </header>
+        <div class="upload-desc">
+          <p>请上传当前就诊人的资料，避免包含他人隐私信息。</p>
+          <p>支持图片与 PDF，每次上传请确保是一份独立且完整的病历 / 报告。</p>
+        </div>
+        <div class="upload-entry-grid">
+          <button data-action="choose-upload-image">
+            <i>▧</i>
+            <span>图片上传</span>
+          </button>
+          <button data-action="choose-upload-file">
+            <i>☁</i>
+            <span>文件上传</span>
+          </button>
+        </div>
+        <div class="selected-upload-list" data-selected-upload-list></div>
+        <div class="upload-actions">
+          <button data-action="submit-upload">上传</button>
+        </div>
+        <button class="upload-disabled-btn">上传</button>
+        <p class="privacy-note">● 平台将严格保障隐私安全，请放心上传</p>
+      </section>
+    </div>
+
+    <div class="report-field-mask" hidden>
+      <section class="report-field-sheet active" data-report-field-sheet="type">
+        <h3>调整资料类型</h3>
+        <div class="report-type-options">
+          <button class="active" data-action="choose-report-type" data-report-type-value="检查报告">检查报告</button>
+          <button data-action="choose-report-type" data-report-type-value="检验报告">检验报告</button>
+          <button data-action="choose-report-type" data-report-type-value="门诊病历">门诊病历</button>
+          <button data-action="choose-report-type" data-report-type-value="体检报告">体检报告</button>
+        </div>
+        <button class="report-field-cancel" data-action="close-report-field-sheet">取消</button>
+      </section>
+    </div>
+
+    <div class="bottom-sheet-mask" hidden>
+      <section class="bottom-sheet date-picker-sheet" data-sheet="period-picker">
+        <div class="date-picker-toolbar">
+          <button data-action="close-sheet">取消</button>
+          <button data-action="confirm-period">完成</button>
+        </div>
+        <div class="date-wheel" data-period-wheel>
+          <div class="wheel-column" data-wheel-column="year"></div>
+          <div class="wheel-column" data-wheel-column="month"></div>
+          <div class="wheel-column" data-wheel-column="day"></div>
+        </div>
+      </section>
+
+      <section class="bottom-sheet" data-sheet="cycle-form">
+        <h3>经期设置</h3>
+        <div class="setting-input-row">
+          <label>经期周期</label>
+          <div><input data-cycle-days type="number" min="21" max="45" value="28" /><span>天</span></div>
+        </div>
+        <div class="setting-input-row">
+          <label>经期时长</label>
+          <div><input data-period-days type="number" min="3" max="10" value="5" /><span>天</span></div>
+        </div>
+        <div class="sheet-actions">
+          <button data-action="close-sheet">取消</button>
+          <button data-action="save-cycle">确定</button>
+        </div>
+      </section>
+
+      <section class="bottom-sheet" data-sheet="period-edit">
+        <h3>编辑经期记录</h3>
+        <p class="sheet-desc">修改本次经期的开始时间和结束时间</p>
+        <div class="setting-input-row">
+          <label>开始时间</label>
+          <div><input data-period-edit-start type="date" value="2026-06-01" /></div>
+        </div>
+        <div class="setting-input-row">
+          <label>结束时间</label>
+          <div><input data-period-edit-end type="date" value="2026-06-05" /></div>
+        </div>
+        <div class="sheet-actions">
+          <button data-action="close-sheet">取消</button>
+          <button data-action="save-period-edit">确定</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="./preview.js"></script>
+  </body>
+</html>
